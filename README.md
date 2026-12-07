@@ -43,6 +43,6 @@ Me caracterizo por mi capacidad de aprendizaje, compromiso y curiosidad por expl
 
 Desarrollo de una página web para un emprendimiento del sector de belleza, enfocada en presentar sus servicios, fortalecer su presencia digital y ofrecer una experiencia visual atractiva a sus visitantes.
 
-🌐 [Visitar Encanto Capilar]
+🌐 https://encantocapilar.com.co/
 
 ⭐ Siempre aprendiendo, creando y construyendo nuevas oportunidades a través de la tecnología.
